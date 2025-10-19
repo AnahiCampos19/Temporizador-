@@ -1,0 +1,17 @@
+{
+  "name": "temporizador",
+  "version": "1.0.0",
+  "description": "Aplicación de temporizador desarrollada con Node.js y Express. Permite iniciar, pausar y reiniciar un temporizador desde una interfaz web sencilla, ideal para tareas de productividad o gestión de tiempo. Fácil de usar y personalizar.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
